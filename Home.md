@@ -6,10 +6,7 @@ This project provides a simple terminal for Arma 3 log reading and server monito
 
 It is planned that more advanced features will be added in the future but for now it is a simple text output terminal.
 
-Below you can find the basic requirements to run, how to setup on a local or remote system and how to connect to a remote source.
-
-### Basic requirements...
-Java SE 17+
+Below you can find guides for how to setup on a local or remote system and how to connect to a remote source.
 
 ### Guides
 [Local installation](https://github.com/barri3/A3MissionLog/wiki/Local-Usage)

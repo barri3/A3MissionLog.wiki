@@ -1,1 +1,1 @@
-This is where remote connection will be explained
+### Currently not implemented

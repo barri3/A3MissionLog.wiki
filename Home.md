@@ -13,8 +13,8 @@ Java SE 17+
 
 ### Guides
 [Local installation](https://github.com/barri3/A3MissionLog/wiki/Local-Usage)
+[Remote connection](https://github.com/barri3/A3MissionLog/wiki/Remote-Connection)
 [Remote installation](https://github.com/barri3/A3MissionLog/wiki/Remote-Usage)
-[Remote connection](https://github.com/barri3/A3MissionLog/wiki/Remote-connection)
 
 
 

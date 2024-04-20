@@ -13,7 +13,9 @@
 
 ### Type information
 String: A string of characters
+
 int: Between -2147483648 and 2147483647
+
 boolean: true, false, 1, 0, y, n
 
 ### Value detection

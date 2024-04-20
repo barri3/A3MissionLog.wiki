@@ -15,6 +15,7 @@ Below you can find a download link, how to setup on a local or remote system and
 [Local installation](https://github.com/barri3/A3MissionLog/wiki/Local-Usage)
 [Remote connection](https://github.com/barri3/A3MissionLog/wiki/Remote-Connection)
 [Remote installation](https://github.com/barri3/A3MissionLog/wiki/Remote-Usage)
+[Settings File](https://github.com/barri3/A3MissionLog/wiki/Settings-File)
 
 
 

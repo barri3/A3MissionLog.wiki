@@ -8,8 +8,11 @@ It is planned that more advanced features will be added in the future but for no
 
 Below you can find a download link, how to setup on a local or remote system and how to connect to a remote source.
 
+### Requirements
+Java SE 17+
+
 ### Downloads
-~~[Version 2404000](http://barri3.org/launchpad/barri3-a3missionlog.exe)~~ or [Direct from Dist](https://github.com/barri3/A3MissionLog/tree/1bfe34e0776002b0bc7ae11c4a1ac964102056ca/dist)
+[Direct from Dist](https://github.com/barri3/A3MissionLog/tree/1bfe34e0776002b0bc7ae11c4a1ac964102056ca/dist)
 
 ### Guides
 [Local installation](https://github.com/barri3/A3MissionLog/wiki/Local-Usage)
